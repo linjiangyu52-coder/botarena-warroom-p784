@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena War-Room — replayable sealed-bid duels</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark">◈</span> BOTARENA <em>WAR-ROOM</em></div>
+  <nav id="tabs">
+    <button data-screen="arena" class="on">Arena</button>
+    <button data-screen="replay">Replay</button>
+    <button data-screen="league">Leaderboard</button>
+    <button data-screen="version">Version lab</button>
+    <button data-screen="dev">Developer</button>
+  </nav>
+  <div class="seedchip">seed <b id="headSeed">42</b> · log <b id="headHash">—</b></div>
+</header>
+<main id="app"></main>
+<footer>30 orders × 2 legs (seats swapped) · 24 capacity · cost 3/unit · lowest valid bid wins · seat A takes ties · fully offline, deterministic</footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
